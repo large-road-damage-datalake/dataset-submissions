@@ -1,0 +1,18 @@
+{
+  "type": "heatmap",
+  "title": "Objects on images - distribution for every class",
+  "x_labels": [
+    "0",
+    "1"
+  ],
+  "y_labels": [
+    "crack"
+  ],
+  "z": [
+    [
+      0,
+      23
+    ]
+  ],
+  "description": "Value = number of images where class has exactly x objects."
+}

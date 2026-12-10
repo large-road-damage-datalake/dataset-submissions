@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "default_view": "all",
+  "view_order": [
+    "all",
+    "japan",
+    "india"
+  ],
+  "views": {
+    "all": {
+      "id": "all",
+      "label": "All",
+      "split_names": [
+        "data"
+      ],
+      "summary": {
+        "num_images": 23,
+        "num_annotations": 23,
+        "num_images_with_annotations": 23,
+        "num_images_without_annotations": 0,
+        "num_classes": 1,
+        "annotation_coverage": 1.0,
+        "class_distribution": {
+          "crack": 23
+        },
+        "resolutions": [
+          "512x512",
+          "640x480"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "512x512",
+            "count": 9
+          },
+          {
+            "resolution": "640x480",
+            "count": 14
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              23,
+              23,
+              1.0,
+              1.4293
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              23
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              23,
+              1.4293,
+              2.5169,
+              0.6809,
+              113.0,
+              22.0703,
+              471.0,
+              93.5417,
+              290.78,
+              59.1729
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              0,
+              23
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 0
+                },
+                {
+                  "x": "1",
+                  "y": 23
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 1.4293
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/samples",
+        "samples_manifest": "visualizations/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "japan": {
+      "id": "japan",
+      "label": "Japan",
+      "split_names": [
+        "data"
+      ],
+      "summary": {
+        "num_images": 14,
+        "num_annotations": 14,
+        "num_images_with_annotations": 14,
+        "num_images_without_annotations": 0,
+        "num_classes": 1,
+        "annotation_coverage": 1.0,
+        "class_distribution": {
+          "crack": 14
+        },
+        "resolutions": [
+          "640x480"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "640x480",
+            "count": 14
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              14,
+              14,
+              1.0,
+              1.4519
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              14
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              14,
+              1.4519,
+              2.5169,
+              0.8206,
+              143.0,
+              29.7917,
+              449.0,
+              93.5417,
+              300.21,
+              62.5446
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              0,
+              14
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 0
+                },
+                {
+                  "x": "1",
+                  "y": 14
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 1.4519
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/country_views/japan/samples",
+        "samples_manifest": "visualizations/country_views/japan/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/japan/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/japan/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/japan/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "india": {
+      "id": "india",
+      "label": "India",
+      "split_names": [
+        "data"
+      ],
+      "summary": {
+        "num_images": 9,
+        "num_annotations": 9,
+        "num_images_with_annotations": 9,
+        "num_images_without_annotations": 0,
+        "num_classes": 1,
+        "annotation_coverage": 1.0,
+        "class_distribution": {
+          "crack": 9
+        },
+        "resolutions": [
+          "512x512"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "512x512",
+            "count": 9
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              9,
+              9,
+              1.0,
+              1.3941
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              9
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              9,
+              1.3941,
+              2.3563,
+              0.6809,
+              113.0,
+              22.0703,
+              471.0,
+              91.9922,
+              276.11,
+              53.928
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              0,
+              9
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 0
+                },
+                {
+                  "x": "1",
+                  "y": 9
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 1.3941
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 9,
+        "slider_pairs": 9,
+        "samples_dir": "visualizations/country_views/india/samples",
+        "samples_manifest": "visualizations/country_views/india/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/india/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/india/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/india/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    }
+  }
+}
