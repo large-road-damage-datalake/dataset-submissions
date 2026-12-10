@@ -1,0 +1,14 @@
+# Files of a built package that are not submitted: local ones, and those publishing takes
+# from the official template.
+submissions/*/stats/stats.json
+submissions/*/local.env
+submissions/*/config.yaml
+submissions/*/scripts/
+submissions/*/src/
+submissions/*/.gitignore
+submissions/*/config.example.yaml
+submissions/*/create_venv.sh
+submissions/*/requirements.txt
+
+__pycache__/
+.template/

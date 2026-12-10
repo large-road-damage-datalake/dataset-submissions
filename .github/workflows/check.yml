@@ -1,0 +1,45 @@
+name: Check submission
+
+# pull_request_target takes this workflow and tools/ from main, so a pull request cannot change
+# its own checks. The submitted files are fetched as data and nothing in them is ever executed.
+on:
+  pull_request_target:
+    paths: ["submissions/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: large-road-damage-datalake/dataset-template
+          path: .template
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install "PyYAML>=6.0"
+      - name: Fetch the submitted files
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch origin "pull/$PR/head"
+          git worktree add --detach "$RUNNER_TEMP/submitted" "$HEAD_SHA"
+      - name: Run the official checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python tools/check_pr.py --template .template --head "$RUNNER_TEMP/submitted" --base "$BASE_SHA"
