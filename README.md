@@ -34,7 +34,9 @@ Once a maintainer merges the pull request, your dataset gets its own repository 
 
 ### Reviewing a Pull Request
 
-Merge only when the check passed and every changed file is under `submissions/`. The checks do not have the dataset, so look at:
+Merge only when every changed file is under `submissions/` and the check passed: a pull request that edits `.github/` can fake a passing check. For a first-time contributor, GitHub waits for you to approve the run; look at the changed files first.
+
+The checks do not have the dataset, so look at:
 
 - the licence, against what the dataset owners state
 - the download link: it works without a request or agreement

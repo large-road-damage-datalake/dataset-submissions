@@ -1,9 +1,10 @@
 name: Check submission
 
-# pull_request_target takes this workflow and tools/ from main, so a pull request cannot change
-# its own checks. The submitted files are fetched as data and nothing in them is ever executed.
+# The tools come from main and the submitted files are only read. A pull request can still edit
+# this workflow to fake its result, so merge only changes under submissions/. Publishing runs the
+# checks again from main.
 on:
-  pull_request_target:
+  pull_request:
     paths: ["submissions/**"]
 
 permissions:
@@ -20,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/checkout@v7
